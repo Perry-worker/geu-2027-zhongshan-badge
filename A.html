@@ -1,0 +1,218 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E9E4DA;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;color:#1F2A33;-webkit-font-smoothing:antialiased}
+.sheet{width:1000px;height:1414px;background:#FFFFFF;margin:0 auto;position:relative;overflow:hidden}
+.hd{background:linear-gradient(125deg,#122F4A,#0B2035);color:#fff;padding:26px 40px 22px;position:relative}
+.hd:after{content:"";position:absolute;right:0;top:0;width:260px;height:100%;background:radial-gradient(circle at 80% 30%,rgba(252,76,2,.35),transparent 70%)}
+.hd .top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:2px;color:#E3B96A;font-weight:700;position:relative;z-index:1}
+.hd .top .pill{background:#FC4C02;color:#fff;padding:4px 14px;border-radius:100px;letter-spacing:1px}
+.hd h1{font-size:30px;font-weight:800;margin:10px 0 4px;position:relative;z-index:1}
+.hd h1 span{color:#FF8A4D}
+.hd .sub{font-size:13px;color:#C7D5E0;position:relative;z-index:1}
+.hd .meta{display:flex;gap:26px;margin-top:14px;font-size:12px;color:#A9BCCB;position:relative;z-index:1}
+.hd .meta b{color:#EAF1F6;font-weight:600}
+.body{padding:26px 40px}
+.sec{margin-bottom:22px}
+.sec-t{font-size:15px;font-weight:800;color:#122F4A;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.sec-t .bar{width:5px;height:17px;background:#FC4C02;border-radius:3px}
+.sec-t small{font-size:11px;color:#8A97A2;font-weight:500;letter-spacing:1px}
+.row1{display:grid;grid-template-columns:360px 1fr;gap:26px;align-items:start}
+.badge-box{position:relative;width:360px;height:360px;background:radial-gradient(circle at 50% 42%,#FFFFFF,#F4EFE6 75%,#ECE4D6);border:1px solid #E5DDD0;border-radius:16px;display:flex;align-items:center;justify-content:center}
+.badge-box .base{width:340px;height:340px;filter:drop-shadow(3px 6px 7px rgba(18,47,74,.22))}
+.badge-box .overlay{position:absolute;inset:10px;width:340px;height:340px}
+.cap{font-size:11px;color:#7B8892;text-align:center;margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+.lay th{background:#F4F6F8;color:#5A6A76;font-weight:700;text-align:left;padding:8px 9px;font-size:11px;border-bottom:2px solid #E1E6EA}
+.lay td{padding:9px 9px;border-bottom:1px solid #EDF0F2;vertical-align:middle;color:#33414C}
+.lay td.lt{font-weight:700;color:#122F4A;white-space:nowrap}
+.lay td.h{font-weight:800;color:#D93F00;white-space:nowrap}
+.lay td.fin{color:#6B7883;font-size:11px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;color:#fff;font-size:12px;font-weight:800}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:11px;color:#6B7883}
+.legend span b{color:#122F4A}
+.sec-box{background:#FAF8F4;border:1px solid #E7E0D4;border-radius:12px;padding:14px 18px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:8px 26px;font-size:12px}
+.spec .it{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed #E5DDD0}
+.spec .it .k{color:#6B7883;min-width:78px;font-weight:600}
+.spec .it .v{color:#23313C;font-weight:600}
+.spec .it .v em{font-style:normal;color:#D93F00}
+.color-chip{display:inline-block;width:12px;height:12px;border-radius:3px;background:#FC4C02;vertical-align:-2px;margin-right:5px;border:1px solid #C93E00}
+.rules{background:#FFF6F0;border:1px solid #F5D8C2;border-radius:12px;padding:12px 18px;font-size:11.5px;color:#5A4539;line-height:1.75}
+.rules b{color:#C93E00}
+.sign{position:absolute;left:40px;right:40px;bottom:24px;border-top:2px solid #122F4A;padding-top:12px;display:flex;justify-content:space-between;align-items:flex-end;font-size:11px;color:#6B7883}
+.sign .lines{display:flex;gap:36px}
+.sign .lines div{width:190px;border-bottom:1px solid #B9C2CA;padding-bottom:4px}
+.foot-note{font-size:10.5px;color:#95A1AA;margin-top:8px}
+</style></head><body>
+    <div class="sheet">
+      <div class="hd">
+        <div class="top"><span>GEU · 2027 战略会 · 中山文创徽章　|　RELIEF BADGE SPECIFICATION</span><span class="pill">方案 A</span></div>
+        <h1>浮雕工艺打样说明 · <span>岐江启航</span></h1>
+        <div class="sub">经典圆形珐琅章 —— 供供应商开模 / 打样确认使用，请严格按本单层级与参数执行</div>
+        <div class="meta">
+          <span>规格：<b>圆形 · Ø 40 mm</b></span>
+          <span>工艺：<b>锌合金压铸 + 立体浮雕 + 电镀 + 烤漆</b></span>
+          <span>版本：<b>V1.0</b></span>
+        </div>
+      </div>
+      <div class="body">
+        <div class="sec">
+          <div class="sec-t"><span class="bar"></span>一、正面图稿与浮雕层级标注 <small>FRONT ARTWORK &amp; RELIEF LEVELS</small></div>
+          <div class="row1">
+            <div>
+              <div class="badge-box"><div class="base"><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="a-gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F7E0A8"/><stop offset=".45" stop-color="#E3B96A"/>
+              <stop offset="1" stop-color="#B88736"/>
+            </linearGradient>
+            <linearGradient id="a-navy" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1B4266"/><stop offset="1" stop-color="#0B2035"/>
+            </linearGradient>
+            <linearGradient id="a-orange" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1667" y2="1143">
+              <stop offset="0" stop-color="#FF7A3D"/><stop offset=".45" stop-color="#FC4C02"/>
+              <stop offset="1" stop-color="#D93F00"/>
+            </linearGradient>
+            <path id="a-arcT" d="M 78 200 A 122 122 0 0 1 322 200"/>
+            <path id="a-arcB" d="M 66 200 A 134 134 0 0 0 334 200"/>
+            <path id="a-G" fill="url(#a-orange)" fill-rule="evenodd" d="M 747,479 L 729,499 L 714,526 L 672,680 L 675,691 L 682,695 L 1150,695 L 1150,704 L 1100,890 L 1097,895 L 699,895 L 661,905 L 627,927 L 607,950 L 596,970 L 553,1125 L 553,1134 L 559,1142 L 1110,1142 L 1188,1125 L 1248,1100 L 1303,1065 L 1356,1016 L 1383,982 L 1405,947 L 1436,874 L 1546,464 L 1546,456 L 1541,449 L 822,447 L 784,456 Z M 1664,4 L 1659,0 L 855,0 L 813,8 L 776,19 L 741,34 L 696,61 L 642,109 L 615,143 L 585,196 L 566,248 L 526,249 L 470,258 L 422,272 L 365,297 L 315,328 L 270,365 L 236,401 L 201,449 L 173,501 L 151,561 L 0,1122 L 0,1136 L 6,1142 L 324,1142 L 328,1138 L 562,266 L 569,248 L 1595,248 L 1601,246 L 1607,237 L 1666,19 Z"/>
+          </defs>
+          <!-- 金属外圈 -->
+          <circle cx="200" cy="200" r="186" fill="url(#a-gold)"/>
+          <circle cx="200" cy="200" r="176" fill="url(#a-navy)"/>
+          <circle cx="200" cy="200" r="160" fill="none" stroke="url(#a-gold)" stroke-width="2" opacity=".8"/>
+          <circle cx="200" cy="200" r="150" fill="url(#a-navy)" stroke="url(#a-gold)" stroke-width="1" opacity=".95"/>
+          <!-- 弧排文字 -->
+          <text fill="#F6E3BC" font-size="20" font-weight="800" letter-spacing="5" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+            <textPath href="#a-arcT" startOffset="50%" text-anchor="middle">GEU · 战略会</textPath>
+          </text>
+          <text fill="#F6E3BC" font-size="16" font-weight="700" letter-spacing="4" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+            <textPath href="#a-arcB" startOffset="50%" text-anchor="middle">2027 · 中山</textPath>
+          </text>
+          <!-- 两侧装饰星点 -->
+          <circle cx="62" cy="200" r="3" fill="#E3B96A"/><circle cx="338" cy="200" r="3" fill="#E3B96A"/>
+          <!-- GOFO 大 G -->
+          <g transform="translate(137,108) scale(0.0756)"><use href="#a-G"/></g>
+          <!-- 岐江桥剪影 -->
+          <g transform="translate(0,8)">
+            <!-- 桥面 -->
+            <rect x="96" y="252" width="208" height="7" rx="2" fill="url(#a-gold)"/>
+            <!-- 两座门式桥塔 -->
+            <rect x="140" y="214" width="7" height="40" fill="url(#a-gold)"/>
+            <rect x="253" y="214" width="7" height="40" fill="url(#a-gold)"/>
+            <rect x="134" y="214" width="19" height="5" rx="1" fill="url(#a-gold)"/>
+            <rect x="247" y="214" width="19" height="5" rx="1" fill="url(#a-gold)"/>
+            <!-- 斜拉索 -->
+            <g stroke="#E3B96A" stroke-width="1.4" opacity=".9">
+              <line x1="143" y1="219" x2="98" y2="252"/><line x1="143" y1="219" x2="120" y2="252"/>
+              <line x1="143" y1="219" x2="165" y2="252"/><line x1="143" y1="219" x2="190" y2="252"/>
+              <line x1="256" y1="219" x2="210" y2="252"/><line x1="256" y1="219" x2="235" y2="252"/>
+              <line x1="256" y1="219" x2="280" y2="252"/><line x1="256" y1="219" x2="302" y2="252"/>
+            </g>
+            <!-- 岐江水波 -->
+            <g stroke="#5FA7D6" stroke-width="2" fill="none" stroke-linecap="round" opacity=".85">
+              <path d="M 110 268 q 10 -5 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0"/>
+              <path d="M 128 278 q 10 -4 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0" opacity=".6"/>
+            </g>
+          </g>
+        </svg></div><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" class="overlay"><circle cx="200" cy="150" r="18" fill="#FC4C02" stroke="#FFFFFF" stroke-width="4"/><text x="200" y="156" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="800" font-family="Arial,sans-serif">1</text><circle cx="200" cy="262" r="18" fill="#FC4C02" stroke="#FFFFFF" stroke-width="4"/><text x="200" y="268" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="800" font-family="Arial,sans-serif">2</text><line x1="92" y1="150" x2="138" y2="96" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><line x1="92" y1="150" x2="138" y2="96" stroke="#FC4C02" stroke-width="1.6" stroke-linecap="round"/><circle cx="138" cy="96" r="4" fill="#FC4C02" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="92" cy="150" r="18" fill="#FC4C02" stroke="#FFFFFF" stroke-width="4"/><text x="92" y="156" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="800" font-family="Arial,sans-serif">3</text></svg></div>
+              <div class="cap">编号 ①②③ 对应右侧浮雕层级 · 颜色以图稿与 #FC4C02 专色为准</div>
+            </div>
+            <div>
+              <table class="lay">
+                <tr><th style="width:34px">层</th><th style="width:66px">工艺</th><th>对应元素</th><th style="width:64px">凸起高度</th><th style="width:150px">表面处理</th></tr>
+                <tr>
+          <td><span class="num" style="background:#FC4C02">1</span></td>
+          <td class="lt">高浮雕</td>
+          <td>GOFO 橙色大 G 标志</td>
+          <td class="h">1.2 mm</td>
+          <td class="fin">亮面 · 品牌专色 #FC4C02</td>
+        </tr><tr>
+          <td><span class="num" style="background:#C99A45">2</span></td>
+          <td class="lt">中浮雕</td>
+          <td>外圈金属边 / 岐江桥桥塔与桥面</td>
+          <td class="h">0.8 mm</td>
+          <td class="fin">抛光 · 电镀香槟金</td>
+        </tr><tr>
+          <td><span class="num" style="background:#8F9AA3">3</span></td>
+          <td class="lt">浅浮雕</td>
+          <td>弧排文字 / 斜拉索 / 岐江水波</td>
+          <td class="h">0.4 mm</td>
+          <td class="fin">烤漆填色 · 藏青底 + 金/蓝线</td>
+        </tr><tr>
+          <td><span class="num" style="background:#122F4A">B</span></td>
+          <td class="lt">底　板</td>
+          <td>徽章底板（凹底）</td>
+          <td class="h">1.5 mm</td>
+          <td class="fin">藏青烤漆 · 哑光</td>
+        </tr>
+              </table>
+              <div class="legend">
+                <span><b>① 高浮雕</b> = 品牌主标志，最高最亮</span>
+                <span><b>② 中浮雕</b> = 边框与主图形</span>
+                <span><b>③ 浅浮雕</b> = 文字与细线</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sec">
+          <div class="sec-t"><span class="bar"></span>二、浮雕侧视剖面与高度 <small>CROSS-SECTION &amp; HEIGHT</small></div>
+          <div class="sec-box"><svg viewBox="0 0 780 205" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
+      <defs>
+        <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#E85D04"/>
+        </marker>
+      </defs>
+      <!-- 底板 -->
+      <rect x="30" y="126" width="650" height="40" rx="3" fill="#122F4A" stroke="#0B2035" stroke-width="1.5"/>
+      <text x="355" y="151" text-anchor="middle" fill="#C7D5E0" font-size="13" font-weight="600" font-family="PingFang SC,Microsoft YaHei,sans-serif">锌合金底板 1.5 mm（凹底烤漆）</text>
+      <!-- 高浮雕 1.2 -->
+      <rect x="65" y="94" width="165" height="32" rx="3" fill="#FC4C02" stroke="#C93E00" stroke-width="1.5"/>
+      <circle cx="147" cy="110" r="12" fill="#fff" opacity=".95"/>
+      <text x="147" y="115" text-anchor="middle" fill="#FC4C02" font-size="14" font-weight="800" font-family="Arial,sans-serif">1</text>
+      <text x="147" y="85" text-anchor="middle" fill="#B83800" font-size="12" font-weight="700" font-family="PingFang SC,Microsoft YaHei,sans-serif">高浮雕 1.2 mm</text>
+      <!-- 中浮雕 0.8 -->
+      <rect x="275" y="105" width="165" height="21" rx="3" fill="#E3B96A" stroke="#B88736" stroke-width="1.5"/>
+      <circle cx="357" cy="115" r="11" fill="#fff" opacity=".95"/>
+      <text x="357" y="120" text-anchor="middle" fill="#B88736" font-size="13" font-weight="800" font-family="Arial,sans-serif">2</text>
+      <text x="357" y="96" text-anchor="middle" fill="#8F6822" font-size="12" font-weight="700" font-family="PingFang SC,Microsoft YaHei,sans-serif">中浮雕 0.8 mm</text>
+      <!-- 浅浮雕 0.4 -->
+      <rect x="485" y="116" width="165" height="10" rx="2" fill="#F2DEAF" stroke="#C9A45E" stroke-width="1.5"/>
+      <circle cx="567" cy="121" r="10" fill="#fff" opacity=".95"/>
+      <text x="567" y="125" text-anchor="middle" fill="#A07A32" font-size="12" font-weight="800" font-family="Arial,sans-serif">3</text>
+      <text x="567" y="108" text-anchor="middle" fill="#8F6822" font-size="12" font-weight="700" font-family="PingFang SC,Microsoft YaHei,sans-serif">浅浮雕 0.4 mm</text>
+      <!-- 总厚尺寸线（右侧留白，不压底板） -->
+      <line x1="725" y1="94" x2="725" y2="166" stroke="#E85D04" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+      <line x1="682" y1="94" x2="733" y2="94" stroke="#E85D04" stroke-width="1" stroke-dasharray="3 2" opacity=".7"/>
+      <line x1="682" y1="166" x2="733" y2="166" stroke="#E85D04" stroke-width="1" stroke-dasharray="3 2" opacity=".7"/>
+      <text x="725" y="84" text-anchor="middle" fill="#E85D04" font-size="12" font-weight="700" font-family="PingFang SC,Microsoft YaHei,sans-serif">总厚 ≈ 2.7 mm</text>
+      <text x="30" y="195" fill="#6B7883" font-size="11" font-family="PingFang SC,Microsoft YaHei,sans-serif">※ 剖面为示意，凸起高度以标注数值为准，压铸公差 ±0.1 mm</text>
+    </svg></div>
+        </div>
+        <div class="sec">
+          <div class="sec-t"><span class="bar"></span>三、工艺规格参数 <small>PRODUCTION SPECS</small></div>
+          <div class="sec-box"><div class="spec">
+            <div class="it"><span class="k">材质</span><span class="v">锌合金压铸（Zinc Alloy）</span></div>
+            <div class="it"><span class="k">尺寸 / 总厚</span><span class="v">圆形 · Ø 40 mm · 总厚 ≈ 2.7 mm</span></div>
+            <div class="it"><span class="k">表面电镀</span><span class="v">凸部亮面电镀香槟金 / 古铜金</span></div>
+            <div class="it"><span class="k">填色工艺</span><span class="v">烤漆 / 仿珐琅，凹底哑光</span></div>
+            <div class="it"><span class="k">品牌专色</span><span class="v"><span class="color-chip"></span><em>GOFO 橙 #FC4C02</em>（须专色打样）</span></div>
+            <div class="it"><span class="k">文字内容</span><span class="v">2027 / GEU / 战略会 / 中山</span></div>
+            <div class="it"><span class="k">背面配件</span><span class="v">蝴蝶扣别针 或 强磁吸（二选一）</span></div>
+            <div class="it"><span class="k">包装</span><span class="v">独立 OPP 袋 + 年度编号收藏卡</span></div>
+          </div></div>
+        </div>
+        <div class="sec" style="margin-bottom:0">
+          <div class="sec-t"><span class="bar"></span>四、标志与打样要求 <small>LOGO &amp; SAMPLING REQUIREMENTS</small></div>
+          <div class="rules">
+            <b>GOFO 标志：</b>按随附官方矢量 1:1 浮雕输出，<b>不得拉伸、旋转、改色、加描边或变形</b>；橙色须用 #FC4C02 专色，打样后与色卡实物比对。<br>
+            <b>文字：</b>「2027 / GEU / 战略会 / 中山」以图稿为准，不得错字、漏字；浮雕后须清晰可读。<br>
+            <b>打样交付：</b>请先提供 3D 浮雕效果图，再出实物样 1–2 枚；确认浮雕立体感、专色、金属光泽与文字清晰度后再开大货。
+          </div>
+        </div>
+      </div>
+      <div class="sign">
+        <div class="lines"><div>供应商确认 / 签字：</div><div>打样日期：</div></div>
+        <div>GEU 2027 战略会 · 文创徽章打样单　|　方案 A · 岐江启航</div>
+      </div>
+    </div></body></html>
